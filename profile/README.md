@@ -49,5 +49,5 @@ Planning a new web project, or need help with an existing one? Please get in tou
   <a href="https://www.Doebeling.de"><img src="https://raw.githubusercontent.com/DOEBELING/.github/main/assets/footer-icon.svg" height="69" align="left" alt="DÖBELING Projektbüro"></a>
   <sub>Made with ☕ in Franconia</sub><br>
   <sub>Hornschuchpromenade 7 · 90762 Fürth · Germany</sub><br>
-  <sub>© 2009–2026 <a href="https://www.Doebeling.de">DÖBELING Projektbüro</a> · <a href="https://legal.doebeling.de/impressum/">Imprint</a> · <a href="https://legal.doebeling.de/datenschutzerklaerung/">Data Protection</a></sub>
+  <sub>© 2009–2026 <a href="https://www.Doebeling.de">DÖBELING Projektbüro</a> · <a href="https://doebeling.de/en/legal-notice">Imprint</a> · <a href="https://doebeling.de/datenschutz">Data Protection</a></sub>
 </p>
